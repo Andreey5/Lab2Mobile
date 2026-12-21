@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Art Space</string>
+    <string name="previous">Назад</string>
+    <string name="next">Далее</string>
+    <string name="previous_description">Показать предыдущее произведение</string>
+    <string name="next_description">Показать следующее произведение</string>
+    <string name="artist_format">Автор: %1$s (%2$d)</string>
+    <string name="artist_sample">учебная иллюстрация</string>
+    <string name="art_1_title">Закат над холмами</string>
+    <string name="art_1_description">Произведение «Закат над холмами»</string>
+    <string name="art_2_title">Круги</string>
+    <string name="art_2_description">Произведение «Круги»</string>
+    <string name="art_3_title">Горные хребты</string>
+    <string name="art_3_description">Произведение «Горные хребты»</string>
+    <string name="art_4_title">Морской бриз</string>
+    <string name="art_4_description">Произведение «Морской бриз»</string>
+</resources>

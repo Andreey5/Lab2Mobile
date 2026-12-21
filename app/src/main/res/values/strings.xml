@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Art Space</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+    <string name="previous_description">Show the previous artwork</string>
+    <string name="next_description">Show the next artwork</string>
+    <string name="artist_format">Artist: %1$s (%2$d)</string>
+    <string name="artist_sample">sample illustration</string>
+    <string name="art_1_title">Sunset over the hills</string>
+    <string name="art_1_description">Artwork "Sunset over the hills"</string>
+    <string name="art_2_title">Circles</string>
+    <string name="art_2_description">Artwork "Circles"</string>
+    <string name="art_3_title">Mountain ridges</string>
+    <string name="art_3_description">Artwork "Mountain ridges"</string>
+    <string name="art_4_title">Sea breeze</string>
+    <string name="art_4_description">Artwork "Sea breeze"</string>
+</resources>
